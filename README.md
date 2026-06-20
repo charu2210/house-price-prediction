@@ -170,7 +170,3 @@ HousePricePrediction/
 Manipal University Jaipur
 
 B.Tech CSE (Data Science & Engineering)
-
----
-```
-```
